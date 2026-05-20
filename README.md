@@ -1,1 +1,0 @@
-# CodeAlpha.Credit-Scoring-model
